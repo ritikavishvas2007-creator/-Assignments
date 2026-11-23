@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 14: Nested and Responsive Tables</title>
+  <style>
+    /* Wrapper to make the table scroll horizontally on small screens */
+    .table-responsive {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    /* Outer table styling */
+    .outer-table {
+      border-collapse: collapse;
+      margin: 10px auto;
+      font-family: Georgia, serif;
+    }
+
+    .outer-table th,
+    .outer-table td {
+      border: 1px solid #555;
+      padding: 10px 14px;
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    /* Inner (nested) table styling */
+    .inner-table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    .inner-table th,
+    .inner-table td {
+      border: 1px solid #555;
+      padding: 8px 12px;
+      text-align: left;
+    }
+
+    .inner-table th {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="table-responsive">
+    <table class="outer-table">
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Lab Batches</th>
+          <th>Faculty</th>
+          <th>Room</th>
+          <th>Time</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Friday</td>
+          <td>
+            <!-- Nested Table inside the 'Lab Batches' cell -->
+            <table class="inner-table">
+              <thead>
+                <tr>
+                  <th>Batch</th>
+                  <th>System</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>A1</td>
+                  <td>PC 1-20</td>
+                </tr>
+                <tr>
+                  <td>A2</td>
+                  <td>PC 21-40</td>
+                </tr>
+              </tbody>
+            </table>
+          </td>
+          <td>Dr. Sharma</td>
+          <td>Lab 2</td>
+          <td>2-4 PM</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</body>
+</html>

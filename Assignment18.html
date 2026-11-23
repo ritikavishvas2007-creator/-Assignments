@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABC College Admission 2026</title>
+  <style>
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .page-container {
+      max-width: 750px;
+      margin: 0 auto;
+    }
+
+    header, footer {
+      background-color: #19247c;
+      color: #ffffff;
+      text-align: center;
+      padding: 18px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+
+    main {
+      padding: 15px 60px;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+
+    /* Table Styling */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+
+    caption {
+      font-weight: normal;
+      margin-bottom: 6px;
+      font-size: 15px;
+    }
+
+    th, td {
+      border: 1px solid #b5b5b5;
+      padding: 6px 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #e6e8f0;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    /* Form Styling */
+    fieldset {
+      border: 1px solid #888888;
+      padding: 15px;
+      margin-bottom: 15px;
+    }
+
+    legend {
+      padding: 0 5px;
+      font-size: 15px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 15px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      font-family: inherit;
+      font-size: 14px;
+      padding: 4px;
+      border: 1px solid #767676;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+      width: 240px;
+    }
+
+    textarea {
+      width: 440px;
+      max-width: 100%;
+      height: 75px;
+    }
+
+    button {
+      padding: 5px 12px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    footer {
+      padding: 12px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-container">
+    <!-- Semantic Header -->
+    <header>
+      <h1>ABC College Admission 2026</h1>
+    </header>
+
+    <!-- Semantic Main Content -->
+    <main>
+      <section aria-labelledby="courses-heading">
+        <h2 id="courses-heading">Courses and Fees</h2>
+        
+        <table>
+          <caption>Available Courses</caption>
+          <thead>
+            <tr>
+              <th scope="col">Course</th>
+              <th scope="col">Seats</th>
+              <th scope="col">Fees</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>B.Tech CSE</td>
+              <td>120</td>
+              <td>&#8377;90,000</td>
+            </tr>
+            <tr>
+              <td>BCA</td>
+              <td>60</td>
+              <td>&#8377;45,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Validated & Accessible Form -->
+      <section aria-label="Student Admission Form">
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Application Form</legend>
+
+            <div class="form-group">
+              <label for="student-name">Name:</label>
+              <input type="text" id="student-name" name="name" required minlength="2">
+            </div>
+
+            <div class="form-group">
+              <label for="student-email">Email:</label>
+              <input type="email" id="student-email" name="email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="course-select">Course:</label>
+              <select id="course-select" name="course" required>
+                <option value="btech-cse" selected>B.Tech CSE</option>
+                <option value="bca">BCA</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="statement">Statement:</label>
+              <textarea id="statement" name="statement" required minlength="10"></textarea>
+            </div>
+
+            <button type="submit">Apply</button>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <!-- Semantic Footer -->
+    <footer>
+      <p style="margin: 0;">&copy; 2026 ABC College</p>
+    </footer>
+  </div>
+
+</body>
+</html>
